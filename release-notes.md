@@ -1,16 +1,19 @@
-VIDE Cut — Video Edition 0.6.0 — APK universal untuk perangkat Android 11–14, termasuk perangkat dengan RAM terbatas.
+VIDE-CUT 0.7.0 — APK universal untuk perangkat Android 11–14, termasuk perangkat dengan RAM terbatas.
 
 Yang baru:
-- Identitas merek baru **VIDE Cut — Video Edition**: logo simbol V geometris charcoal/cyan dengan segitiga Play, ikon aplikasi baru, splash screen putih, nama tampilan aplikasi, header beranda, dan halaman Tentang memakai identitas VIDE Cut.
-- Seluruh fitur sebelumnya tetap sama: **AI Like** sebagai pusat pembuatan media AI, **Gallery AI**, tombol Power yang bisa digeser, playhead putih di tengah timeline dengan tombol (+) penyisipan media di posisi playhead, banner musiman, thumbnail efek, lisensi di Tentang setelah ketuk 2 kali, dan ekspor cepat.
+- Beranda didesain ulang: terang, putih/biru dengan aksen ungu, header logo dan akun/pengaturan, banner musiman yang tetap berganti otomatis mengikuti tanggal, tombol Buat Proyek, Impor Video, Lanjutkan Editing, Edit Foto, grid alat utama (Auto Edit, Efek, Transisi, Teks, Audio, AI Like), dan Proyek Terbaru dengan thumbnail, durasi, tanggal, dan ukuran proyek.
+- Navigasi bawah baru: Beranda, Studio, Proyek, Pengaturan. Studio menjadi rumah AI Like, Gallery AI, Koleksi saya, dan alat kreatif, jadi semua halaman lama tetap bisa diakses.
+- Efek dan filter kustom: impor filter LUT .cube dan preset efek .vfx.json milik Anda ke Koleksi saya yang tersimpan di perangkat, pakai langsung di editor (tab Filter dan Efek, bagian Koleksi saya), atur kekuatan/kecepatan preset, ganti nama, perbarui dari berkas, atau hapus. Berkas impor divalidasi dan preset berupa parameter aman, bukan kode.
+- Pemeriksaan pembaruan dari aplikasi ke sumber rilis resmi: bila ada versi baru, aplikasi menawarkan unduhan langsung tanpa perlu masuk akun apa pun dan tanpa memaksa.
+- Semua fitur lama dipertahankan: AI Like dengan pilihan model dan tombol Power, Gallery AI, playhead putih dengan penyisipan media di posisi playhead, banner musiman, ekspor cepat, dan proyek lama tetap kompatibel.
 
 Detail file:
-- Paket: id.vicut.app (tetap, agar bisa memperbarui versi sebelumnya), versionCode 60000, minSdk 30, targetSdk 35.
-- Ukuran: 166.859.959 byte (sekitar 159 MB).
-- SHA-256: e61487b5528cec070ff6370be738356d578099a8f44685204c2b5c4de965a07b
+- Paket: id.vicut.app, versionCode 70000, minSdk 30, targetSdk 35.
+- Ukuran: 166.945.975 byte (sekitar 159 MB).
+- SHA-256: 50afd4138abf8c477c95ef1941be4bbae441c9551432bf0385f94cb1a94734ab
 
 Cara pasang: unduh VICUT.apk dari asset rilis ini, buka file-nya di HP, lalu izinkan pemasangan dari sumber tersebut bila Android meminta izin. Ini pembaruan dari versi sebelumnya dengan tanda tangan yang sama, jadi proyek dan pengaturan tetap ada.
 
-Catatan kejujuran pengujian: struktur APK terverifikasi (label VIDE Cut, minSdk 30, kedua ABI armeabi-v7a + arm64-v8a, semua library native ber-API 30 atau lebih rendah, zipalign dan tanda tangan sama dengan versi sebelumnya). Versi ini belum terbukti terpasang/terbuka di emulator Android 11–14 maupun HP sungguhan; uji nyata berikutnya adalah memasangnya dan melaporkan hasilnya.
+Catatan kejujuran pengujian: struktur APK terverifikasi (minSdk 30, kedua ABI armeabi-v7a + arm64-v8a, semua library native ber-API 30 atau lebih rendah, zipalign dan tanda tangan sama dengan versi sebelumnya). Versi ini belum terbukti terpasang/terbuka di HP sungguhan maupun emulator Android 11–14, dan pembuatan media AI belum diuji dengan API key sungguhan.
 
-VIDE Cut adalah fork CanCut berlisensi GPL-3.0.
+VIDE-CUT adalah fork berlisensi GPL-3.0; atribusi dan teks lisensi ada di dalam aplikasi dan source.
