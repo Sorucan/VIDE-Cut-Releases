@@ -6,7 +6,7 @@ Editor video profesional dengan AI untuk Android (versi Windows segera hadir).
 
 Unduh versi terbaru dari halaman [Releases](https://github.com/Sorucan/VIDE-Cut-Releases/releases) — pilih berkas `VICUT.apk` pada rilis terbaru. Unduhan dapat dilakukan langsung tanpa masuk (sign in).
 
-- **Versi saat ini:** 0.5.3
+- **Versi saat ini:** 0.6.0
 - **Kebutuhan minimum:** Android 11
 
 ## Catatan
