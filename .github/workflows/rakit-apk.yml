@@ -1,0 +1,21 @@
+name: Rakit APK
+on:
+  push:
+    paths: ["chunks/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rakit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gabung potongan dan verifikasi SHA-256
+        run: |
+          cat chunks/VICUT.apk.part* > VICUT.apk
+          echo "e61487b5528cec070ff6370be738356d578099a8f44685204c2b5c4de965a07b  VICUT.apk" | sha256sum -c -
+      - name: Terbitkan rilis v0.6.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.6.0 VICUT.apk --title "VIDE Cut 0.6.0" --notes-file release-notes.md || gh release upload v0.6.0 VICUT.apk --clobber
