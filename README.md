@@ -6,8 +6,8 @@ Editor video profesional dengan AI untuk Android (versi Windows segera hadir).
 
 Unduh versi terbaru dari halaman [Releases](https://github.com/Sorucan/VIDE-Cut-Releases/releases) — pilih berkas `VIDE-Cut.apk` pada rilis terbaru. Unduhan dapat dilakukan langsung tanpa masuk (sign in).
 
-- **Versi saat ini:** 0.7.1
-- **Kebutuhan minimum:** Android 11
+- **Versi saat ini:** 0.7.2
+- **Kompatibilitas:** Android 10–13 saja (minimum Android 10, maksimum Android 13). Android 14 atau yang lebih baru tidak didukung.
 
 ## Catatan
 
