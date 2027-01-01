@@ -11,9 +11,11 @@ jobs:
       - name: Gabung potongan dan verifikasi SHA-256
         run: |
           cat chunks/VIDE-Cut.apk.part* > VIDE-Cut.apk
-          echo "e22e51c2d4e36e08515413b2d1cf0526d40513311da0d8d1ddd86277b8b659d8  VIDE-Cut.apk" | sha256sum -c -
-      - name: Terbitkan rilis v0.7.2
+          echo "9d0c31b3f7b149ee4c991d796c4494fe4bf4d3244cf0fee1ca53bb1cb3e57d64  VIDE-Cut.apk" | sha256sum -c -
+          cat chunks/VIDE-Cut-Android11.apk.part* > VIDE-Cut-Android11.apk
+          echo "4c42a253d8c81eaebab558872da2a5e8e239727a6ae438b54c131d6ed689f494  VIDE-Cut-Android11.apk" | sha256sum -c -
+      - name: Terbitkan rilis v0.7.3
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v0.7.2 VIDE-Cut.apk --title "VIDE Cut 0.7.2" --notes-file release-notes.md || gh release upload v0.7.2 VIDE-Cut.apk --clobber
+          gh release create v0.7.3 VIDE-Cut.apk VIDE-Cut-Android11.apk --title "VIDE Cut 0.7.3" --notes-file release-notes.md || gh release upload v0.7.3 VIDE-Cut.apk VIDE-Cut-Android11.apk --clobber
